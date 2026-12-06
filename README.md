@@ -41,4 +41,4 @@ Built for the iPAGE Group Unity Developer Intern assessment.
 
 ## Credits
 - [Soldier model: [source](https://assetstore.unity.com/packages/3d/characters/low-poly-soldiers-demo-73611)]
-- [Sounds: [source and licence](https://freesound.org/people/GeorgeHopkins/sounds/537236/), [source and licence](https://freesound.org/people/Jarusca/sounds/521377/), [source and licence](https://freesound.org/people/theplax/sounds/560580/), [source and licence](https://freesound.org/people/smill.and.welson/sounds/858377/)]
+- [Sounds: [Drone](https://freesound.org/people/GeorgeHopkins/sounds/537236/), [Missile Launch](https://freesound.org/people/Jarusca/sounds/521377/), [Impact Explosion](https://freesound.org/people/theplax/sounds/560580/), [Enemy Fire](https://freesound.org/people/smill.and.welson/sounds/858377/)]
