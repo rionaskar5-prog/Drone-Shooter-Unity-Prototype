@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1762565609078022539}
   m_Layer: 0
   m_Name: Missile
-  m_TagString: Untagged
+  m_TagString: Missile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -100,7 +100,7 @@ MonoBehaviour:
   speed: 30
   lifetime: 5
   damage: 1
-  explosionRadius: 3
+  explosionRadius: 2
   explosionPrefab: {fileID: 8875324333436262195, guid: f5e8489d51c3db249b3ba9610802cf7f, type: 3}
 --- !u!1 &4524625753617060787
 GameObject:

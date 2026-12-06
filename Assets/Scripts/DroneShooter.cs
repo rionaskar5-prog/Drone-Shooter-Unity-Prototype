@@ -30,6 +30,6 @@ public class DroneShooter : MonoBehaviour
         }
 
         Instantiate(missilePrefab, spawnPoint.position, spawnPoint.rotation);
-        Debug.LogWarning("SHot");
+        Debug.LogWarning("Shot");
     }
 }
