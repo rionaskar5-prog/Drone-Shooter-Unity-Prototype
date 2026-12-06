@@ -38,6 +38,7 @@ Built for the iPAGE Group Unity Developer Intern assessment.
 ## Screenshots
 ![Gameplay](Screenshots/gameplay.png)
 ![Enemy attack](Screenshots/enemy.png)
+![Game Over](Screenshots/gameover.png)
 
 ## Credits
 - [Soldier model: [Soldier](https://assetstore.unity.com/packages/3d/characters/low-poly-soldiers-demo-73611)]
