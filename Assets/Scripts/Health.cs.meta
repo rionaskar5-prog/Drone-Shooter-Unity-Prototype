@@ -1,2 +1,12 @@
 fileFormatVersion: 2
 guid: 8593e79981ed3da4889a2a5bebf78240
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - destroyEffect: {fileID: 8875324333436262195, guid: f5e8489d51c3db249b3ba9610802cf7f, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

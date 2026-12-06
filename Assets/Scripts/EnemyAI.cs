@@ -20,6 +20,8 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private float fireRate = 1f;           // seconds between shots
     [SerializeField] private float turnSpeed = 8f;
 
+    [SerializeField] private AudioClip shootSound;
+
     private enum State { Patrol, Attack }
     private State state = State.Patrol;
 
@@ -120,9 +122,11 @@ public class EnemyAI : MonoBehaviour
     {
         if (bulletPrefab == null || firePoint == null) return;
 
-        // Aim the bullet at the drone (including height)
         Vector3 aimDir = (player.position - firePoint.position).normalized;
         Instantiate(bulletPrefab, firePoint.position, Quaternion.LookRotation(aimDir));
+
+        if (shootSound != null)
+            AudioSource.PlayClipAtPoint(shootSound, firePoint.position, 0.7f);
     }
 
     // ---------- Detection ----------

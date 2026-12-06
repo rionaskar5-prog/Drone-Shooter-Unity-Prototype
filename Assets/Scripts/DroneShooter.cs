@@ -6,8 +6,19 @@ public class DroneShooter : MonoBehaviour
     [SerializeField] private GameObject missilePrefab;
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private float fireCooldown = 0.5f;
+    [SerializeField] private AudioClip shootSound;
+    [SerializeField] private ParticleSystem muzzleFlash;
+    [SerializeField, Range(0f, 1f)] private float shootVolume = 0.8f;
 
+    private AudioSource audioSource;
     private float nextFireTime;
+
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null) audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;
+    }
 
     private void Update()
     {
@@ -28,8 +39,14 @@ public class DroneShooter : MonoBehaviour
             Debug.LogWarning("DroneShooter: missing prefab or spawn point.");
             return;
         }
-
+        
         Instantiate(missilePrefab, spawnPoint.position, spawnPoint.rotation);
-        Debug.LogWarning("Shot");
+
+        if (muzzleFlash != null)
+            Debug.Log("Muzzle Flashed");
+            muzzleFlash.Play();
+
+        if (shootSound != null)
+            audioSource.PlayOneShot(shootSound, shootVolume);
     }
 }
